@@ -6,7 +6,7 @@ lang: it
 
 # Informativa privacy di Smart Call
 
-Ultimo aggiornamento: 9 dicembre 2026 · versione dell'app 1.3.0
+Ultimo aggiornamento: 17 dicembre 2026 · versione dell'app 1.4.0
 
 Smart Call è un'app per Android che filtra le chiamate in arrivo secondo regole decise da te e, se lo scegli, può diventare la tua app Telefono. Funziona interamente sul telefono.
 
@@ -21,11 +21,17 @@ Smart Call è un'app per Android che filtra le chiamate in arrivo secondo regole
 | Dato | A cosa serve | Dove resta |
 |---|---|---|
 | Numero di chi chiama e, se presente in rubrica, il suo nome | Decidere se consentire, silenziare, rifiutare o bloccare la chiamata secondo le tue regole | Registro delle decisioni, nel database cifrato. Lo conservi per 30 giorni (puoi scegliere 7, 90 o 365 giorni, nessun limite, oppure disattivarlo) |
-| Rubrica (sola lettura) | Riconoscere contatti e gruppi | Non viene copiata. Restano solo i riferimenti ai contatti che inserisci in regole, gruppi o liste |
+| Rubrica | Riconoscere contatti e gruppi; cancellare i numeri duplicati, se lo chiedi tu | Non viene copiata nell'app. Restano solo i riferimenti ai contatti che inserisci in regole, gruppi o liste |
 | Regole, profili, liste, impostazioni | Funzionamento dell'app | Database cifrato |
 | Calendario (sola lettura, solo se crei un'automazione o una condizione di calendario) | Capire se in questo momento c'è un appuntamento | Gli eventi vengono letti al momento e non vengono salvati. I titoli non finiscono nel registro |
 | Dispositivi Bluetooth associati (solo se crei un'automazione Bluetooth) | Attivare un profilo quando l'auto o le cuffie si collegano | Nome e indirizzo dei dispositivi scelti, sul telefono. Nessuna ricerca di dispositivi e nessuna posizione |
 | Registro chiamate di sistema (solo in modalità Telefono completo) | Mostrare le chiamate recenti nel tastierino | Viene letto e non copiato |
+
+## Modifiche alla rubrica
+
+L'app modifica la rubrica solo quando usi **Trova numeri duplicati** e confermi la cancellazione. Toglie i numeri doppi che hai scelto ed elimina un contatto solo se resta senza altri dati, dopo avertelo mostrato. Se la rubrica è sincronizzata con un account (per esempio Google), è quel servizio a riportare la modifica sull'account. Prima di cancellare puoi salvare una copia dei contatti interessati nella cartella Download del telefono: il file non è cifrato e resta finché non lo elimini tu.
+
+Il permesso di modifica viene chiesto solo in quel momento. Se hai già concesso la lettura dei contatti, Android può concederlo senza mostrare un'altra richiesta.
 
 ## Cosa l'app non fa
 
